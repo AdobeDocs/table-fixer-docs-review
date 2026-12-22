@@ -1,4 +1,4 @@
-# Adobe Table Fixer
+# Table Fixer
 
 Adobe Table Fixer helps you define table headers in InDesign and preserve their associations in exported PDFs. You can choose which cells each header labels, including tables with grouped or multilevel headers.
 
